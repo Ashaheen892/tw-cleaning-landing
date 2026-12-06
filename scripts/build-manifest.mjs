@@ -180,6 +180,19 @@ const components = [
     ],
   },
   {
+    title: "فقاعات الفيديو (ريلز)",
+    icon: "sicon-image",
+    name: "fresh-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["شاهد النتيجة", "See it work"], title: ["مقاطع قصيرة من بيوت حقيقية", "Short clips from real homes"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/4440686/4440686-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440686/pexels-photo-4440686.jpeg?auto=compress&cs=tinysrgb&w=600", ["رشة واحدة", "One spray"], ["منظف المطبخ", "Kitchen cleaner"], ["اطلبه", "Order it"], "#stains"],
+        ["https://videos.pexels.com/video-files/4440700/4440700-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440700/pexels-photo-4440700.jpeg?auto=compress&cs=tinysrgb&w=600", ["زجاج بلا آثار", "Streak-free glass"], ["منظف متعدد", "All-purpose"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/4440707/4440707-sd_360_640_20fps.mp4", "https://images.pexels.com/videos/4440707/pexels-photo-4440707.jpeg?auto=compress&cs=tinysrgb&w=600", ["رائحة الحمام", "Bathroom fresh"], ["نسيم البحر", "Sea breeze"], ["الروائح", "Scents"], "#scents"],
+        ["https://videos.pexels.com/video-files/4440709/4440709-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440709/pexels-photo-4440709.jpeg?auto=compress&cs=tinysrgb&w=600", ["الأرضيات", "Floors"], ["مركّز ١٠ مل لكل لتر", "10 ml per litre"], ["الحاسبة", "Calculator"], "#dilution"],
+      ] }),
+  },
+  {
     title: "أسئلة النقاء",
     icon: "sicon-help",
     name: "clean-faq",
@@ -247,6 +260,13 @@ const components = [
     }),
   },
   {
+    title: "ملصق خصم النقاء (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "fresh-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["أول تعبئة", "First refill"], title: ["خصم على اشتراك التعبئة", "Off your refill plan"], text: ["ابدأ الاشتراك بالكود ويصلك أول شهر بنصف السعر تقريباً.", "Start with the code and your first month costs about half."], percent: ["٤٠٪", "40%"], code: "NAQAA40", note: ["على الشهر الأول من الاشتراك.", "On the first month of the plan."], button: ["ابدأ الاشتراك", "Start the plan"], image: IMG.bottles }),
+  },
+  {
     title: "فوتر النقاء",
     icon: "sicon-store",
     name: "fresh-footer",
@@ -263,26 +283,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن المنظفات", "Hello, I have a question about cleaners"],
       waBg: "#0aa5b8", waInk: "#ffffff", topBg: "#a3d63b", topInk: "#0f2a33",
     }),
-  },
-  {
-    title: "فقاعات الفيديو (ريلز)",
-    icon: "sicon-image",
-    name: "fresh-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["شاهد النتيجة", "See it work"], title: ["مقاطع قصيرة من بيوت حقيقية", "Short clips from real homes"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/4440686/4440686-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440686/pexels-photo-4440686.jpeg?auto=compress&cs=tinysrgb&w=600", ["رشة واحدة", "One spray"], ["منظف المطبخ", "Kitchen cleaner"], ["اطلبه", "Order it"], "#stains"],
-        ["https://videos.pexels.com/video-files/4440700/4440700-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440700/pexels-photo-4440700.jpeg?auto=compress&cs=tinysrgb&w=600", ["زجاج بلا آثار", "Streak-free glass"], ["منظف متعدد", "All-purpose"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/4440707/4440707-sd_360_640_20fps.mp4", "https://images.pexels.com/videos/4440707/pexels-photo-4440707.jpeg?auto=compress&cs=tinysrgb&w=600", ["رائحة الحمام", "Bathroom fresh"], ["نسيم البحر", "Sea breeze"], ["الروائح", "Scents"], "#scents"],
-        ["https://videos.pexels.com/video-files/4440709/4440709-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440709/pexels-photo-4440709.jpeg?auto=compress&cs=tinysrgb&w=600", ["الأرضيات", "Floors"], ["مركّز ١٠ مل لكل لتر", "10 ml per litre"], ["الحاسبة", "Calculator"], "#dilution"],
-      ] }),
-  },
-  {
-    title: "ملصق خصم النقاء (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "fresh-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["أول تعبئة", "First refill"], title: ["خصم على اشتراك التعبئة", "Off your refill plan"], text: ["ابدأ الاشتراك بالكود ويصلك أول شهر بنصف السعر تقريباً.", "Start with the code and your first month costs about half."], percent: ["٤٠٪", "40%"], code: "NAQAA40", note: ["على الشهر الأول من الاشتراك.", "On the first month of the plan."], button: ["ابدأ الاشتراك", "Start the plan"], image: IMG.bottles }),
   },
 ];
 
