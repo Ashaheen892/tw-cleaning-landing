@@ -294,7 +294,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-cleaning-landing",
-  name: { ar: "مجموعة المنظفات", en: "Cleaning" },
+  name: { ar: "مجموعة المنظفات", en: "Saji Cleaning" },
   description: {
     ar: "صفحتا هبوط لمتاجر المنظفات. نقاء تعرض المنظف ودليل البقع وعدّة الغرف وحاسبة التخفيف والروائح والتوفير بالتعبئة وقبل وبعد، ولمعان تختصر الطريق إلى العدّة والاشتراك والنتيجة.",
     en: "Two landing pages for cleaning stores. Naqaa shows the cleaner, a stain guide, room kits, a dilution calculator, scents, refill savings and before and after. Lamaan goes straight to the kit, the plan and results.",
