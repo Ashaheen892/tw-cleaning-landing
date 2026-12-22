@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(5217900, 1000),
@@ -23,23 +23,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس النقاء",
-    icon: "sicon-store",
-    name: "fresh-bar",
-    props: { "min-height": "130px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 112×112 بكسل. تُقص دائرية بلمعة فقاعة. تظهر بحجم ٢٨×٢٨ بكسل.",
-      bars: [
-        ["عبوات تعبئة توفّر حتى ٤٠٪", "Refill packs save up to 40%", "image", "", IMG.thumb, "right"],
-        ["تركيبات آمنة على الأطفال والحيوانات", "Safe around kids and pets", "icon", "sicon-shield-check", "", "still"],
-        ["توصيل خلال ٢٤ ساعة داخل المدينة", "Delivery within 24 hours in the city", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["نقاء", "Naqaa"], mark: ["بيت نظيف بلا روائح قاسية", "a clean home without harsh smells"],
-      links: [[["البقع", "Stains"], "#stains"], [["الغرف", "Rooms"], "#rooms"], [["التخفيف", "Dilution"], "#dilution"], [["الروائح", "Scents"], "#scents"], [["التعبئة", "Refills"], "#refill"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط نوتو كوفي العربي للعناوين والنص.",
-    }),
-  },
   {
     title: "واجهة النقاء",
     icon: "sicon-image",
@@ -186,10 +169,10 @@ const components = [
     props: { "min-height": "560px" },
     fields: reelsFields({ kicker: ["شاهد النتيجة", "See it work"], title: ["مقاطع قصيرة من بيوت حقيقية", "Short clips from real homes"], text: ["", ""],
       items: [
-        ["https://videos.pexels.com/video-files/4440686/4440686-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440686/pexels-photo-4440686.jpeg?auto=compress&cs=tinysrgb&w=600", ["رشة واحدة", "One spray"], ["منظف المطبخ", "Kitchen cleaner"], ["اطلبه", "Order it"], "#stains"],
-        ["https://videos.pexels.com/video-files/4440700/4440700-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440700/pexels-photo-4440700.jpeg?auto=compress&cs=tinysrgb&w=600", ["زجاج بلا آثار", "Streak-free glass"], ["منظف متعدد", "All-purpose"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/4440707/4440707-sd_360_640_20fps.mp4", "https://images.pexels.com/videos/4440707/pexels-photo-4440707.jpeg?auto=compress&cs=tinysrgb&w=600", ["رائحة الحمام", "Bathroom fresh"], ["نسيم البحر", "Sea breeze"], ["الروائح", "Scents"], "#scents"],
-        ["https://videos.pexels.com/video-files/4440709/4440709-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/4440709/pexels-photo-4440709.jpeg?auto=compress&cs=tinysrgb&w=600", ["الأرضيات", "Floors"], ["مركّز ١٠ مل لكل لتر", "10 ml per litre"], ["الحاسبة", "Calculator"], "#dilution"],
+        ["https://videos.pexels.com/video-files/4440686/4440686-sd_360_640_25fps.mp4", "https://images.pexels.com/photos/5217900/pexels-photo-5217900.jpeg?auto=compress&cs=tinysrgb&w=1000", ["رشة واحدة", "One spray"], ["منظف المطبخ", "Kitchen cleaner"], ["اطلبه", "Order it"], "#stains"],
+        ["https://videos.pexels.com/video-files/4440700/4440700-sd_360_640_25fps.mp4", "https://images.pexels.com/photos/11215808/pexels-photo-11215808.jpeg?auto=compress&cs=tinysrgb&w=600", ["زجاج بلا آثار", "Streak-free glass"], ["منظف متعدد", "All-purpose"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/4440707/4440707-sd_360_640_20fps.mp4", "https://images.pexels.com/photos/6612221/pexels-photo-6612221.jpeg?auto=compress&cs=tinysrgb&w=600", ["رائحة الحمام", "Bathroom fresh"], ["نسيم البحر", "Sea breeze"], ["الروائح", "Scents"], "#scents"],
+        ["https://videos.pexels.com/video-files/4440709/4440709-sd_360_640_25fps.mp4", "https://images.pexels.com/photos/10557892/pexels-photo-10557892.jpeg?auto=compress&cs=tinysrgb&w=600", ["الأرضيات", "Floors"], ["مركّز ١٠ مل لكل لتر", "10 ml per litre"], ["الحاسبة", "Calculator"], "#dilution"],
       ] }),
   },
   {
@@ -266,30 +249,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["أول تعبئة", "First refill"], title: ["خصم على اشتراك التعبئة", "Off your refill plan"], text: ["ابدأ الاشتراك بالكود ويصلك أول شهر بنصف السعر تقريباً.", "Start with the code and your first month costs about half."], percent: ["٤٠٪", "40%"], code: "NAQAA40", note: ["على الشهر الأول من الاشتراك.", "On the first month of the plan."], button: ["ابدأ الاشتراك", "Start the plan"], image: IMG.bottles }),
   },
-  {
-    title: "فوتر النقاء",
-    icon: "sicon-store",
-    name: "fresh-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["عبوات تعبئة توفّر حتى ٤٠٪ — توصيل خلال ٢٤ ساعة", "Refill packs save up to 40% — delivery within 24 hours"],
-      brand: ["نقاء", "Naqaa"], mark: ["بيت نظيف بلا روائح قاسية", "a clean home without harsh smells"],
-      about: ["متجر سعودي لمنظفات البيت المركّزة وعبوات التعبئة، بتركيبات آمنة وروائح هادئة.", "A Saudi store for concentrated home cleaners and refills, with safe formulas and gentle scents."],
-      payBg: "#f2fafb", payInk: "#0f2a33", payAccent: "#0aa5b8",
-      col1Title: ["المتجر", "Shop"],
-      col1: [[["دليل البقع", "Stain guide"], "#stains"], [["عدّة الغرف", "Room kits"], "#rooms"], [["الروائح", "Scents"], "#scents"]],
-      col2: [[["التعبئة", "Refills"], "#refill"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ نقاء. جميع الحقوق محفوظة.", "© 2026 Naqaa. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن المنظفات", "Hello, I have a question about cleaners"],
-      waBg: "#0aa5b8", waInk: "#ffffff", topBg: "#a3d63b", topInk: "#0f2a33",
-    }),
-  },
 ];
 
-const tail = ["clean-stats", "clean-brands", "clean-partners", "clean-help", "fresh-offer", "fresh-footer"];
+const tail = ["clean-stats", "clean-brands", "clean-partners", "clean-help", "fresh-offer"];
 const templates = [
-  { name: "naqaa", is_default: true, primary_color: "#0aa5b8", order: ["fresh-bar", "fresh-hero", "stain-guide", "room-kit", "dilution-calc", "scent-wheel", "refill-saver", "shine-compare", "fresh-reels", "clean-faq", ...tail] },
-  { name: "lamaan", is_default: false, primary_color: "#0f2a33", order: ["fresh-bar", "fresh-hero", "room-kit", "refill-saver", "shine-compare", "fresh-reels", "clean-faq", ...tail] },
+  { name: "naqaa", is_default: true, primary_color: "#0aa5b8", order: ["fresh-hero", "stain-guide", "room-kit", "dilution-calc", "scent-wheel", "refill-saver", "shine-compare", "fresh-reels", "clean-faq", ...tail] },
+  { name: "lamaan", is_default: false, primary_color: "#0f2a33", order: ["fresh-hero", "room-kit", "refill-saver", "shine-compare", "fresh-reels", "clean-faq", ...tail] },
 ];
 
 writeBundle({

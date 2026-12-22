@@ -84,9 +84,6 @@ export const baseCss = `
 html[data-lp-editing="0"] .cl-empty, html[data-lp-editing="0"] .cl-hint { display: none !important; }
 .cl-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.cl-host) { background: #f2fafb; }
-html.cl-mode-light { ${LIGHT} }
-html.cl-mode-dark { ${DARK} }
-html.cl-mode-dark body:has(.cl-host) { background: #0b1a1f; }
 .component-card:has(> .cl-host:not(:empty)) { min-height: 0; }
 .cl-root {
   ${LIGHT}
@@ -95,13 +92,8 @@ html.cl-mode-dark body:has(.cl-host) { background: #0b1a1f; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--cl-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.cl-kit-font .cl-root { --display:'Noto Kufi Arabic', system-ui, sans-serif; --sans:'Noto Kufi Arabic', system-ui, sans-serif; font-family: var(--sans); }
 .cl-root.cl-light { ${LIGHT} }
-.cl-root.cl-dark, html.cl-mode-dark .cl-root.cl-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.cl-mode-light) body:has(.cl-host) { background: #0b1a1f; }
-  html:not(.cl-mode-light) .cl-root.cl-auto { ${DARK} }
-}
+.cl-root.cl-dark { ${DARK} }
 .cl-root *, .cl-root *::before, .cl-root *::after { box-sizing: border-box; }
 .cl-root img { max-width: 100%; display: block; }
 .cl-root :where(a) { color: inherit; text-decoration: none; }
